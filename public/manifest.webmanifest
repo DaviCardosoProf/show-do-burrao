@@ -1,0 +1,16 @@
+{
+  "name": "Show do Burrão",
+  "short_name": "Show do Burrão",
+  "lang": "pt-BR",
+  "display": "standalone",
+  "start_url": "/",
+  "theme_color": "#04154a",
+  "background_color": "#04154a",
+  "icons": [
+    {
+      "src": "/estrela.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
