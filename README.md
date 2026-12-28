@@ -2,6 +2,8 @@
 
 [**Jogar agora**](https://show-do-burrao.vercel.app/) &nbsp; · &nbsp; [Experimentar uma pergunta](https://davicardosoprof.github.io/show-do-burrao/) &nbsp; · &nbsp; [Guia visual](https://davicardosoprof.github.io/show-do-burrao/#como-jogar) &nbsp; · &nbsp; [Portfólio](https://davicardosoprof.github.io/)
 
+© 2026 Davi Cardoso. Todos os direitos reservados. [Termos de uso](public/direitos.txt) · [Como citar](CITATION.cff)
+
 **O que há no meio do ovo?** Dê alguns segundos para que cada equipe combine uma resposta. Se a turma se dividir, peça que explique as duas interpretações da pergunta.
 
 Este quiz traz **81 perguntas com explicações** para jogar com a turma. O professor conduz a partida em um único dispositivo. Os estudantes podem participar sem celular ou cadastro.

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Ao citar o jogo, informe autor, título e endereço da versão utilizada."
+type: software
+title: "Show do Burrão"
+authors:
+  - family-names: "Cardoso"
+    given-names: "Davi"
+repository-code: "https://github.com/DaviCardosoProf/show-do-burrao"
+url: "https://show-do-burrao.vercel.app/"
+license-url: "https://github.com/DaviCardosoProf/show-do-burrao/blob/main/LICENSE"
