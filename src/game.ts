@@ -9,22 +9,51 @@ export const colors = [
   "#53bcff",
   "#ff736d",
   "#51eca9",
-  "#ffc356",
-  "#d990ff",
+  "#ffa54e",
+  "#cc91ff",
   "#ff89cc",
+  "#52e6ff",
+  "#ffdd42",
+  "#b6ed54",
+  "#f5f8ff",
 ];
-export const names = ["Azul", "Vermelha", "Verde", "Laranja", "Roxa", "Rosa"];
+export const colorNames = [
+  "Azul",
+  "Vermelha",
+  "Verde",
+  "Laranja",
+  "Roxa",
+  "Rosa",
+  "Ciano",
+  "Amarela",
+  "Lima",
+  "Branca",
+];
 export const portraits = [
-  "Cientista",
-  "Artista",
-  "Pirata",
-  "Filósofo",
+  "Bombeiro",
   "Astronauta",
+  "Chef de cozinha",
+  "Médica",
+  "Piloto de avião",
+  "Engenheiro",
   "DJ",
+  "Padeira",
+  "Detetive",
+  "Agricultor",
+  "Pintora",
+  "Professor",
+  "Pilota de corrida",
+  "Capitão de navio",
+  "Jogadora de futebol",
+  "Juíza",
+  "Fotógrafo",
+  "Roqueiro",
+  "Soldador",
+  "Veterinária",
 ];
 export type Team = { name: string; face: number; color: number };
 export function team(index: number): Team {
-  return { name: "Equipe " + names[index], face: index, color: index };
+  return { name: "Equipe " + colorNames[index], face: index, color: index };
 }
 export type Settings = {
   category: string;

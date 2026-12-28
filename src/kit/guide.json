@@ -13,6 +13,13 @@
       "image": "show-setup.webp"
     },
     {
+      "heading": "Escolha o personagem",
+      "text": "Toque na equipe para escolher uma das 20 profissões do Burrão. Dê um nome à equipe, escolha uma cor e toque em Salvar equipe.",
+      "note": "Há 10 cores. As que já têm equipe aparecem riscadas.",
+      "alt": "Burrão bombeiro em destaque ao lado da galeria de profissões.",
+      "image": "show-editor.webp"
+    },
+    {
       "heading": "Ouça a equipe",
       "text": "Leia a pergunta e as quatro opções. A equipe da vez escolhe uma resposta. Toque na alternativa ou pressione uma tecla de 1 a 4.",
       "note": "Espaço pausa e retoma. Cada equipe responde uma vez por rodada.",
