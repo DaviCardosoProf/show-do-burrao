@@ -1,0 +1,44 @@
+{
+  "name": "Show do Burrão",
+  "title": "Como jogar",
+  "accent": "#ffda45",
+  "bg": "#071b50",
+  "glow": "#2457ad",
+  "slides": [
+    {
+      "heading": "Prepare o palco",
+      "text": "Monte de duas a cinco equipes. Escolha a categoria, o número de rodadas, o tempo e os pontos por acerto. Toque em Iniciar partida.",
+      "note": "Para projetar só o jogo, use Abrir telão e mova a nova janela para o projetor.",
+      "alt": "Equipes e configurações antes da partida.",
+      "image": "show-setup.webp"
+    },
+    {
+      "heading": "Ouça a equipe",
+      "text": "Leia a pergunta e as quatro opções. A equipe da vez escolhe uma resposta. Toque na alternativa ou pressione uma tecla de 1 a 4.",
+      "note": "Espaço pausa e retoma. Cada equipe responde uma vez por rodada.",
+      "alt": "Pergunta sobre a palavra Ovo com quatro alternativas.",
+      "image": "show-play.webp"
+    },
+    {
+      "heading": "Peça uma ajuda",
+      "text": "Pular troca a pergunta. Em Cartas, vire uma carta para eliminar de zero a três opções erradas. Placas recolhe votos e Galera abre a discussão.",
+      "note": "Com as ajudas ativadas, cada equipe pode usar cada recurso uma vez na partida.",
+      "alt": "Quatro cartas viradas para baixo.",
+      "image": "show-cards.webp"
+    },
+    {
+      "heading": "Revele a resposta",
+      "text": "Leia a explicação antes de passar a vez. A pergunta sobre o Ovo se refere à letra que está no meio da palavra.",
+      "note": "O acerto soma os pontos escolhidos. O erro não desconta. Enter avança.",
+      "alt": "Alternativa correta e explicação da resposta.",
+      "image": "show-reveal.webp"
+    },
+    {
+      "heading": "Celebre o resultado",
+      "text": "Confira a classificação e use Revisar erros para retomar as perguntas que causaram mais dúvida, sem mudar o placar.",
+      "note": "Quer outra disputa? Comece uma nova partida ou exporte os resultados.",
+      "alt": "Pódio com a equipe vencedora.",
+      "image": "show-final.webp"
+    }
+  ]
+}

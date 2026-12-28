@@ -1,6 +1,6 @@
 [![Show do Burrão · 81 perguntas para duas a cinco equipes](docs/capa.png)](https://show-do-burrao.vercel.app/)
 
-[**Jogar agora**](https://show-do-burrao.vercel.app/) &nbsp; · &nbsp; [Experimentar uma pergunta](https://davicardosoprof.github.io/show-do-burrao/) &nbsp; · &nbsp; [Folha de atividade](https://davicardosoprof.github.io/materiais/#show-do-burrao) &nbsp; · &nbsp; [Portfólio](https://davicardosoprof.github.io/)
+[**Jogar agora**](https://show-do-burrao.vercel.app/) &nbsp; · &nbsp; [Experimentar uma pergunta](https://davicardosoprof.github.io/show-do-burrao/) &nbsp; · &nbsp; [Guia visual](https://davicardosoprof.github.io/show-do-burrao/#como-jogar) &nbsp; · &nbsp; [Portfólio](https://davicardosoprof.github.io/)
 
 **O que há no meio do ovo?** Dê alguns segundos para que cada equipe combine uma resposta. Se a turma se dividir, peça que explique as duas interpretações da pergunta.
 
@@ -37,9 +37,9 @@ Cada ajuda pode ser usada uma vez por equipe. O relógio para durante a consulta
 
 ## Música e efeitos
 
-A abertura tem metais, guitarra e percussão. Durante as perguntas, um acompanhamento instrumental dá espaço à leitura. A batida muda nas cartas e nos dez segundos finais. A explicação fica em silêncio depois do efeito de resposta.
+A abertura combina metais e percussão. Nas perguntas, a trilha ganha um ritmo de investigação. As cartas e os dez segundos finais têm uma faixa de suspense. A explicação fica em silêncio depois do efeito de resposta e o pódio ganha uma fanfarra.
 
-Abra **Música e efeitos** pelo alto-falante. Ajuste os dois volumes separadamente ou desative o suspense final. O relógio pausa durante o ajuste. As preferências ficam neste navegador. Use **M** durante a partida para silenciar ou reativar o áudio.
+Abra **Música e efeitos** pelo alto-falante. Use **Ouvir trilha** para experimentar a abertura, a rodada, a reta final e a vitória. Ajuste os dois volumes separadamente ou desative o suspense final. O relógio pausa durante o ajuste. As preferências ficam neste navegador. Use **M** durante a partida para silenciar ou reativar o áudio.
 
 As trilhas originais e os efeitos foram criados para o jogo com o Sound, editados e mixados com Web Audio. O áudio começa após a primeira interação e só toca na janela do professor. Se usar um projetor, selecione a saída de som no computador.
 
