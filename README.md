@@ -1,75 +1,132 @@
-[![Show do Burrão · 81 perguntas para duas a cinco equipes](docs/capa.png)](https://show-do-burrao.vercel.app/)
+<p align="center">
+<a href="https://show-do-burrao.vercel.app/"><picture>
+  <source media="(max-width: 600px)" srcset="docs/capa-mob.png">
+  <img src="docs/capa.png" alt="Show do Burrão · Davi Cardoso · Abrir jogo" width="100%">
+</picture></a>
+</p>
 
-[**Jogar agora**](https://show-do-burrao.vercel.app/) &nbsp; · &nbsp; [Experimentar uma pergunta](https://davicardosoprof.github.io/show-do-burrao/) &nbsp; · &nbsp; [Guia visual](https://davicardosoprof.github.io/show-do-burrao/#como-jogar) &nbsp; · &nbsp; [Portfólio](https://davicardosoprof.github.io/)
+<p align="center">
+  <a href="https://show-do-burrao.vercel.app/"><strong>Jogar agora</strong></a> ·
+  <a href="https://davicardosoprof.github.io/show-do-burrao/#como-jogar">Guia visual</a> ·
+  <a href="https://davicardosoprof.github.io/show-do-burrao/">Apresentação</a>
+</p>
 
-© 2026 Davi Cardoso. Todos os direitos reservados. [Termos de uso](public/direitos.txt) · [Como citar](CITATION.cff)
+## O que há no meio do ovo?
 
-**O que há no meio do ovo?** Dê alguns segundos para que cada equipe combine uma resposta. Se a turma se dividir, peça que explique as duas interpretações da pergunta.
-
-Este quiz traz **81 perguntas com explicações** para jogar com a turma. O professor conduz a partida em um único dispositivo. Os estudantes podem participar sem celular ou cadastro.
+Leia a pergunta em voz alta antes de mostrar as alternativas. Depois, escreva **OVO** no quadro. Dê à turma dez segundos para decidir se mantém a primeira resposta.
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/rodada-mob.png">
-  <img src="docs/rodada.png" alt="Rodada com a pegadinha do ovo, tempo restante e ajudas da equipe azul." width="100%">
+  <img src="docs/rodada.png" alt="Rodada da pegadinha do ovo com as opções Gema, Clara, V e Um pintinho." width="100%">
 </picture>
 
-## Uma partida em sala
+<details>
+<summary><strong>Revelar a resposta e uma segunda pegadinha</strong></summary>
 
-1. Em **Preparar partida**, monte de duas a cinco equipes. Toque na equipe para mudar o nome e escolher entre 10 cores e 20 profissões para o Burrão.
-2. Escolha a categoria, as rodadas, o tempo e os pontos por acerto. Para reproduzir o exemplo, abra **Escolher pergunta de abertura** e procure por **meio do ovo**.
-3. Para projetar, selecione **Abrir telão** e mova a segunda janela para a tela estendida do mesmo computador. Na janela do professor, marque a resposta da equipe. Também é possível jogar em uma única janela.
-4. Cada equipe responde uma vez por rodada. O jogo sorteia perguntas sem repetição e reserva uma troca por equipe quando as ajudas estão ativas.
-5. Depois da última rodada, use **Revisar erros** para refazer as questões sem alterar o placar. O **Histórico** guarda as escolhas da partida. **Exportar CSV** baixa o resumo por equipe e o registro das respostas.
-
-## Quatro ajudas por equipe
-
-| Ajuda | O que acontece |
-| --- | --- |
-| Pular | A equipe recebe outra pergunta e continua com a vez. |
-| Placas | A turma levanta as placas. O professor registra os votos tocando nas alternativas. |
-| Cartas | A equipe escolhe uma carta que elimina de zero a três alternativas incorretas. |
-| Galera | A turma pode discutir pistas antes de a equipe responder. |
-
-Cada ajuda pode ser usada uma vez por equipe. O relógio para durante a consulta à turma ou a escolha das cartas. Para discutir todas as questões sem pressa, selecione **Sem limite**.
+A resposta do jogo é a letra **V**, no centro da palavra **O–V–O**. Quem escolheu a gema imaginou o alimento. Peça à equipe que mude o enunciado para que só uma dessas leituras faça sentido.
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/explicacao-mob.png">
-  <img src="docs/explicacao.png" alt="Explicação da pegadinha com o V no centro da palavra ovo." width="100%">
+  <img src="docs/explicacao.png" alt="A resposta destaca a letra V no meio da palavra ovo." width="100%">
 </picture>
 
-## Música e efeitos
+Outra pergunta do jogo é **“Quantos meses do ano têm 28 dias?”** Todos têm pelo menos 28. O que muda se acrescentarmos a palavra *exatamente*?
 
-A abertura combina metais e percussão. Nas perguntas, a trilha ganha um ritmo de investigação. As cartas e os dez segundos finais têm uma faixa de suspense. A explicação fica em silêncio depois do efeito de resposta e o pódio ganha uma fanfarra.
+</details>
 
-Abra **Música e efeitos** pelo alto-falante. Use **Ouvir trilha** para experimentar a abertura, a rodada, a reta final e a vitória. Ajuste os dois volumes separadamente ou desative o suspense final. O relógio pausa durante o ajuste. As preferências ficam neste navegador. Use **M** durante a partida para silenciar ou reativar o áudio.
+O **Show do Burrão** reúne **81 questões** com quatro alternativas e explicações. São 32 pegadinhas, 39 perguntas de conhecimentos e 10 de humor. Um professor conduz a gincana em uma tela. A turma participa sem precisar de celular ou cadastro.
 
-As trilhas originais e os efeitos foram criados para o jogo com o Sound, editados e mixados com Web Audio. O áudio começa após a primeira interação e só toca na janela do professor. Se usar um projetor, selecione a saída de som no computador.
+## Como organizar a gincana
 
-## Controles e funcionamento offline
+1. Em **Preparar partida**, forme de duas a cinco equipes. Toque em cada uma para definir o nome, escolher uma das dez cores e dar uma profissão ao Burrão. São 20 personagens.
+2. Escolha a categoria, as rodadas, o tempo e os pontos por acerto. Para começar pelo exemplo, deixe **Misturadas**, abra **Escolher pergunta de abertura** e busque **meio do ovo**.
+3. Toque em **Iniciar partida**. Cada equipe responde uma vez por rodada, e as perguntas saem sem repetição. O acerto soma pontos. O erro mantém o placar.
 
-- **1 a 4** selecionam uma resposta ou uma carta e registram votos na consulta por placas.
-- **Espaço** pausa ou retoma a rodada. **Enter** avança após a explicação. Quando um botão tem foco, essas teclas acionam o próprio botão.
-- Antes da aula, abra o jogo com internet e aguarde o carregamento completo. A versão de produção guarda os recursos no navegador para reabrir sem conexão. A partida fica no mesmo perfil do navegador. Exporte o CSV antes de limpar os dados do site ou iniciar outra partida.
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/equipes-mob.png">
+  <img src="docs/equipes.png" alt="Seis das vinte profissões do Burrão, de bombeiro a detetive." width="100%">
+</picture>
 
-## Desenvolvimento
+**Para uma partida curta**, experimente três equipes e duas rodadas de 30 segundos por pergunta. Serão seis perguntas, duas por equipe. Para ouvir as justificativas sem pressa, escolha **Sem limite**.
 
-O projeto usa Svelte 5, TypeScript e Vite. O [banco de questões](perguntas.json) mantém o enunciado, as quatro alternativas, o índice da resposta correta e a explicação. As [regras da partida](src/game.ts) são testadas independentemente da interface.
+## Quatro ajudas, uma vez por equipe
 
-Com Node.js 24 e npm, execute na raiz do projeto
+| Ajuda | Como usar |
+| --- | --- |
+| **Pular** | Troque a pergunta. A mesma equipe continua com a vez. |
+| **Placas** | Peça à turma que mostre os votos e registre cada um na alternativa correspondente. |
+| **Cartas** | A equipe vira uma carta e elimina de zero a três opções incorretas. |
+| **Galera** | Abra a conversa para a turma e deixe a decisão final com a equipe da vez. |
+
+No pódio, abra **Revisar erros** para dar outra chance às equipes sem mexer no placar. Em **Histórico**, consulte as escolhas da partida. **Exportar CSV** salva o resumo das equipes e o registro das respostas.
+
+<details>
+<summary><strong>Ver as cartas e o pódio</strong></summary>
+
+| Escolha da equipe | Classificação final |
+| --- | --- |
+| ![Quatro cartas disponíveis para a equipe](public/guia/show-cards.webp) | ![Pódio com os pontos de cada equipe](public/guia/show-final.webp) |
+
+</details>
+
+## No computador do professor
+
+**Projeção.** Use **Abrir telão** e leve a nova janela para a tela estendida. Os controles e o som ficam no computador do professor. Também é possível jogar em uma única janela.
+
+**Música e efeitos.** No alto-falante, use **Ouvir trilha** para testar abertura, rodada, suspense e vitória. Ajuste música e efeitos separadamente. Se preferir, desative o suspense dos dez segundos finais.
+
+**Sem internet.** Abra o jogo com conexão antes da aula. Aguarde o carregamento e teste a reabertura sem rede no mesmo navegador. Exporte o CSV antes de iniciar outra partida ou limpar os dados do site.
+
+<details>
+<summary><strong>Atalhos de teclado</strong></summary>
+
+| Tecla | Ação |
+| --- | --- |
+| <kbd>1</kbd> a <kbd>4</kbd> | Escolher a resposta ou carta, ou registrar um voto em Placas. |
+| <kbd>Espaço</kbd> | Pausar ou retomar a rodada. |
+| <kbd>Enter</kbd> | Avançar após a explicação. |
+| <kbd>M</kbd> | Desligar ou religar o som. |
+
+Quando um botão está em foco, Espaço e Enter acionam esse botão.
+
+</details>
+
+<details>
+<summary><strong>Como funciona o código e como testar localmente</strong></summary>
+
+A interface usa **Svelte 5** e **TypeScript**, com compilação pelo **Vite**. O [banco de questões](perguntas.json) guarda as alternativas, o índice da resposta e a explicação. O [motor da partida](src/game.ts) cuida do sorteio, do relógio, das ajudas e da pontuação. A [tela de jogo](src/Stage.svelte) também apresenta a rodada no telão.
+
+Use Node.js 24 e npm. Na raiz do projeto, execute
 
 ```sh
 npm ci
+npm run check
+npm test
 npm run dev
 ```
 
-Para validar e gerar a versão de produção, execute
+Para testar a versão de produção, encerre o servidor de desenvolvimento e execute
 
 ```sh
-npm run check
-npm test
 npm run build
+npm run preview
 ```
 
-A Vercel publica a pasta `dist`. As fontes e suas licenças ficam em `public`.
+O [script de uso offline](offline.mjs) prepara o cache na pasta `dist`. Abra o endereço da prévia, aguarde a primeira carga, desconecte a rede e recarregue a página.
 
-[Conheça a edição Matemática](https://davicardosoprof.github.io/show-do-burrao/matematica/) · [Davi Cardoso](https://github.com/DaviCardosoProf)
+[Testes da partida](tests/show.test.ts) · [Áudio](src/audio.ts) · [Armazenamento local](src/kit/io.ts)
+
+Ícones [Lucide](https://lucide.dev/license) e fontes [Outfit](public/outfit-OFL.txt) e [Montserrat](public/montserrat-OFL.txt). As quatro trilhas e os cinco efeitos foram criados para o jogo com o Sound e são reproduzidos com Web Audio.
+
+</details>
+
+## Autoria e uso em aula
+
+**[Davi Cardoso](https://github.com/DaviCardosoProf)** · Professor de Matemática em Campinas, SP<br>
+[Portfólio](https://davicardosoprof.github.io/) · [Projetos](https://davicardosoprof.github.io/projetos/) · [Currículo](https://davicardosoprof.github.io/sobre/) · [Currículo em PDF](https://davicardosoprof.github.io/curriculo.pdf)
+
+Você pode jogar, projetar a versão oficial em aula e compartilhar o link com outros professores. Para publicar uma adaptação ou reutilizar materiais protegidos, consulte os [termos de uso](public/direitos.txt). Os componentes de terceiros mantêm suas próprias licenças.
+
+© 2026 Davi Cardoso. Todos os direitos reservados. [Licença](LICENSE) · [Como citar](CITATION.cff)
+
+**Conheça também** &nbsp; [Show do Burrão · Edição Matemática](https://davicardosoprof.github.io/show-do-burrao/matematica/) &nbsp; · &nbsp; [Stop Algébrico](https://davicardosoprof.github.io/stop-algebrico/)
