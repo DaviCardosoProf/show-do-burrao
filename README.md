@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://show-do-burrao.vercel.app/"><strong>Jogar agora</strong></a> ·
-  <a href="https://davicardosoprof.github.io/show-do-burrao/#como-jogar">Guia visual</a> ·
+  <a href="https://davicardosoprof.github.io/show-do-burrao/#como-usar">Guia visual</a> ·
   <a href="https://davicardosoprof.github.io/show-do-burrao/">Apresentação</a>
 </p>
 
